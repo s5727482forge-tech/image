@@ -56,8 +56,8 @@
     {
       "path": "mods/BetterF3-11.0.3-NeoForge-1.21.1.jar",
       "url": "https://github.com/s5727482forge-tech/image/releases/download/42342/BetterF3-11.0.3-NeoForge-1.21.1.jar",
-      "sha256": "ea3d1a75941847b73b1a554489ec23962e2682ebd19daa04ad69641f1b991538",
-      "size": 659370
+      "sha256": "fe456fde7a9cc3219fe7f9bc6391e37c61e574951eb7c97cc7fb561ff70ca008",
+      "size": 660849
     },
     {
       "path": "mods/blast_resistance_control-1.1.0.jar",
